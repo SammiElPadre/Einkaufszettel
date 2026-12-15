@@ -9,31 +9,76 @@ h1{font-size:34px;margin:0 0 6px}h2{font-size:22px;margin:32px 0 8px}a{color:var
 nav{display:flex;gap:18px;margin-bottom:28px;font-weight:600;flex-wrap:wrap}footer{margin-top:48px;color:var(--muted);font-size:14px}
 </style></head><body><main>
 <nav><a href="./">Sammilabs Einkaufszettel</a><a href="datenschutz.html">Datenschutz</a><a href="https://github.com/SammiElPadre/Einkaufszettel/issues/new">Hilfe &amp; Kontakt</a></nav>
-<h1>Datenschutzerklärung</h1><p class="unter">Stand: 13.12.2026 (Version 1.0.0)</p>
-<div class="kasten"><p><strong>Kurz gesagt:</strong> Sammilabs Einkaufszettel sendet keine personenbezogenen Daten an den Anbieter. Es gibt kein Konto, keinen Server des Anbieters, keine Werbung und keine Analyse- oder Tracking-Dienste. Deine Listen, Läden, Preise und Wiederholungen bleiben auf deinen Geräten.</p></div>
-<h2>Was auf dem Gerät gespeichert wird</h2><ul>
-<li>Einkaufslisten, Artikel, Packungsangaben, Mengen und Kategorien</li>
-<li>Stammläden und gewählte Filialen, Wiederholungsregeln und ihre Zähler</li>
-<li>eigene Kaufpreise mit Datum, Laden und Packung (deine persönliche Kaufhistorie)</li>
-<li>eingegebene oder gescannte Barcodes und die Namen, die du dafür vergibst</li>
-<li>Einstellungen, darunter der Umkreis und – nur wenn du „Ort auf diesem Gerät merken“ wählst – der zuletzt gewählte Ort</li>
-<li>geladene Filialdaten (Läden mit Adresse und Koordinaten, keine persönlichen Daten)</li></ul>
+<h1>Datenschutzerklärung</h1><p class="unter">Stand: 15.12.2026 (Version 1.2.0)</p>
+<div class="kasten"><p><strong>Kurz gesagt:</strong></p><ul>
+<li>Kein Konto, keine Anmeldung.</li>
+<li>Keine Werbung, kein Tracking, keine Nutzungsstatistik, keine Absturzberichte.</li>
+<li>Deine Listen, Läden, Preise und Wiederholungen liegen nur auf deinen Geräten.</li>
+<li>Daten verlassen ein Gerät nur so: verschlüsselt zu Geräten, die du selbst gekoppelt hast; als Barcode an die abschaltbare Produktsuche des Sammilabs-Katalogs; als freiwillige Meldung nach Vorschau und Bestätigung; und als Ziel, wenn du „Route öffnen“ wählst (siehe unten).</li></ul></div>
+<h2>Was auf dem Gerät gespeichert wird</h2><p>Im App-Bereich des Betriebssystems liegt eine lokale Datenbank mit:</p>
+<ul>
+<li>Einkaufslisten, Artikeln, Packungsangaben, Mengen und Kategorien</li>
+<li>Stammläden und gewählten Filialen (Reisefilialen)</li>
+<li>Wiederholungsregeln (nach Termin, nach Verbrauch) und deren Zähler</li>
+<li>eigenen Kaufpreisen mit Datum, Laden und Packung, also deiner persönlichen Kaufhistorie</li>
+<li>eingegebenen oder gescannten Strichcodes und den Namen, die du dafür vergeben hast</li>
+<li>Einstellungen, darunter der Umkreis und – nur wenn du „Ort auf diesem Gerät merken“ anklickst – der zuletzt gewählte Ort</li>
+<li>geladenen Filialdaten-Paketen (Läden mit Adresse und Koordinaten, keine persönlichen Daten)</li></ul>
+<p>Für den WLAN-Abgleich kommen ein Schlüsselpaar dieses Geräts und die öffentlichen Schlüssel deiner gekoppelten Geräte hinzu.</p>
 <p>Löschst du die App, löscht das Betriebssystem diese Daten mit.</p>
-<h2>Abgleich mit deinen Geräten</h2><ul>
-<li>Der Abgleich läuft nur, wenn du ein Gerät gekoppelt hast oder gerade koppelst. Gekoppelt wird mit einem Code, den du am anderen Gerät abliest.</li>
-<li>Die Geräte verbinden sich direkt im eigenen WLAN, ohne Server und ohne Internet, Ende-zu-Ende verschlüsselt und nur zwischen gekoppelten Geräten.</li>
-<li>Übertragen werden Listen, Läden, Preise und Wiederholungen. Der gemerkte Ort und die Filialdaten bleiben auf dem jeweiligen Gerät.</li>
-<li>Damit sich die Geräte finden, macht sich die App im lokalen Netz per Bonjour/mDNS bekannt. Sichtbar ist nur eine zufällige Gerätekennung, die Adresse im Netz und der Port – kein Name und kein Inhalt.</li>
-<li>Am Computer kann der Abgleich auf Wunsch bei geschlossenem Fenster weiterlaufen; das Symbol in der Menüleiste bzw. im Infobereich zeigt das an und beendet ihn.</li></ul>
-<h2>Berechtigungen</h2><ul>
-<li><strong>Kamera</strong> (iPhone, iPad, Android): öffnet sich erst, wenn du „Barcode scannen“ oder beim Koppeln „QR-Code scannen“ antippst. Das Bild wird nur auf dem Gerät nach dem Barcode bzw. QR-Code durchsucht und weder gespeichert noch übertragen. Ohne Kamera-Erlaubnis tippst du den Code ein.</li>
-<li><strong>Standort</strong> (iPhone, iPad, Android, nur bei geöffneter App): nur wenn du in „Unterwegs“ auf „In meiner Nähe“ tippst. Die App liest eine einzige Position, berechnet auf dem Gerät die Entfernungen zu den Läden und verwirft sie. Sie wird weder gespeichert noch übertragen. Am Computer gibt es nur die Ortswahl.</li>
-<li><strong>Lokales Netzwerk:</strong> um deine gekoppelten Geräte im WLAN zu finden und abzugleichen.</li>
-<li><strong>Dateien:</strong> nur ein Filialdaten-Paket, das du selbst auswählst.</li>
-<li>Keine Kontakte, Fotos, Mikrofon, Bluetooth, Hintergrundortung oder Benachrichtigungen.</li></ul>
-<h2>„Route öffnen“</h2><p>Tippst du bei einem Laden auf „Route öffnen“, übergibt die App Koordinaten und Namen dieses Ladens an eine Karten-App bzw. -Website (Mac, iPhone, iPad: Apple Karten; Android: deine Karten-App; Windows und Linux: openstreetmap.org im Browser). Übergeben wird nur das Ziel, nicht deine Position. Was die Karten-App oder Website danach tut, liegt bei deren Anbieter.</p>
-<h2>Käufe</h2><p>Beim Kauf im App Store verarbeitet Apple die nötigen Daten nach seinen eigenen Datenschutzbestimmungen; der Anbieter erhält keine personenbezogenen Daten der Käufer.</p>
-<h2>Spätere Online-Funktionen</h2><p>Ein gemeinsamer Produktkatalog und freiwillige Preisbeiträge sind geplant, aber nicht enthalten. Kommen sie dazu, wird diese Erklärung vorher ergänzt; Beiträge werden dann nur nach Vorschau und ausdrücklicher Bestätigung gesendet.</p>
+<h2>WLAN-Abgleich mit eigenen Geräten</h2><ul>
+<li>Der Abgleich läuft nur, wenn du mindestens ein Gerät gekoppelt hast oder gerade eins koppelst. Gekoppelt wird nur mit einem Code, den du am anderen Gerät abliest.</li>
+<li>Die Geräte verbinden sich direkt im eigenen Netz, ohne Server und ohne Internet. Die Verbindung ist Ende-zu-Ende verschlüsselt (Noise-Protokoll) und nur zwischen gekoppelten Geräten möglich.</li>
+<li>Übertragen werden die Inhalte der Datenbank (Listen, Läden, Preise, Wiederholungen). Der gemerkte Ort und die geladenen Filialdaten bleiben auf dem jeweiligen Gerät.</li>
+<li>Damit sich die Geräte finden, macht die App sich im lokalen Netz per Bonjour/mDNS bekannt. Sichtbar ist dabei nur eine zufällige Gerätekennung, die Adresse im Netz und der Port 47813, kein Name und kein Inhalt.</li>
+<li>Am Computer kann der Abgleich auf Wunsch („WLAN-Abgleich im Hintergrund“) auch bei geschlossenem Fenster weiterlaufen. Das Symbol in der Menüleiste bzw. im Infobereich zeigt das an und beendet ihn.</li>
+<li>iPhone und iPad fragen beim ersten Abgleich nach der Erlaubnis für „Lokales Netzwerk“. Ohne sie arbeitet die App lokal weiter.</li></ul>
+<h2>Export und Import</h2><ul>
+<li>Auf Wunsch sichert die App Listen, Läden, Artikel, Einträge, eigene Kaufpreise und Gerichte in eine Datei. Wohin sie geht, bestimmst du (Sichern-Dialog, Teilen-Menü bzw. Downloads-Ordner). Die App lädt sie nirgends hoch.</li>
+<li>Der Inhalt ist verschlüsselt (Noise-Protokoll). Lesbar ist er nur mit deinem Haushaltsschlüssel, der auf deinen Geräten bleibt, oder mit dem Wiederherstellungscode, den du dir notierst. Sammilabs kann die Datei nicht öffnen.</li>
+<li>Unverschlüsselt im Kopf der Datei stehen nur Erstellzeit, der Gerätename aus „Geräte“ und eine kurze Schlüsselkennung.</li>
+<li>Fotos, dein Ort, Filialdaten und Einstellungen sind nicht enthalten.</li>
+<li>Der Haushaltsschlüssel liegt im Schlüsselbund (iPhone, iPad, Mac), im Android-Schlüsselspeicher oder geschützt durch Windows; unter Linux in einer Datei, die nur dein Benutzerkonto lesen darf. Er wird nicht in iCloud oder Gerätesicherungen übernommen.</li>
+<li>Gekoppelte Geräte übernehmen den Haushaltsschlüssel beim WLAN-Abgleich, verschlüsselt und nur im eigenen Netz.</li></ul>
+<h2>Teilen an die App</h2><ul>
+<li>Einen Kassenbon (PDF) oder eine Austauschdatei kannst du über „Teilen“ oder „Öffnen mit“ an den Einkaufszettel geben. Die App liest die Datei nur auf dem Gerät. Vom Bon speichert sie nur die Preise, die du bestätigst; die geteilte Kopie wird nach dem Lesen gelöscht.</li></ul>
+<h2>Produktsuche im Sammilabs-Katalog</h2><ul>
+<li>Scannst oder tippst du einen Handelsbarcode, den die App noch nicht kennt, fragt sie den Sammilabs-Katalog unter katalog.sammilabs.de. Gesendet wird <strong>nur der Barcode</strong>, ohne Konto, Gerätekennung, Cookies, Standort oder Listeninhalt. Bekannte Produkte findet die App ohne Internet; ladeninterne Codes (z. B. Gewichtsware) werden nie gesendet.</li>
+<li>Beim ersten Online-Scan erklärt ein kurzer Hinweis das. In den Einstellungen schaltest du die Online-Suche unter „Produktsuche“ ab; dann benennst du unbekannte Produkte selbst.</li>
+<li>Der Katalogdienst speichert Produktdaten (Barcode, Name, Marke, Packung, Herkunft), aber keine Anfragen, keine IP-Adressen und keine Gerätedaten. Gegen Missbrauch zählt er Anfragen je Tag unter einem nicht rückrechenbaren Schlüssel aus IP-Adresse und täglich wechselndem Geheimnis; diese Zähler werden nach einem Tag gelöscht.</li>
+<li>Kennt der Katalog den Barcode nicht, fragt der Server – nicht dein Gerät – Open Food Facts. Open Food Facts erfährt dabei nur den Barcode, nicht deine IP-Adresse.</li>
+<li>Der Dienst läuft auf dem Webhosting von ALL-INKL.COM in Deutschland. Der Hoster schreibt Zugriffsprotokolle nur mit vollständig anonymisierter IP-Adresse (aus 11.22.33.44 wird 0.0.0.0), bewahrt sie 7 Tage auf und erstellt daraus eine zusammengefasste Zugriffsstatistik ohne Personenbezug. Der Barcode steht dabei nicht im Protokoll, weil er im Inhalt der Anfrage übertragen wird, nicht in der Adresse.</li>
+<li>Eine Benennung, die du selbst vergibst oder änderst, bleibt auf deinem Gerät.</li></ul>
+<h2>Freiwillige Beiträge an den Sammilabs-Katalog</h2><p>Nichts davon passiert automatisch. Abhaken, Speichern oder eigene Preise lösen keine Übermittlung aus. Für Medikamente gibt es keine Beiträge.</p>
+<ul>
+<li><strong>Produkt melden</strong> (im Artikel und nach dem Scan, nur bei Artikeln mit Handelsbarcode): Eine Vorschau zeigt, was gesendet wird – Barcode, öffentlicher Produktname, optional Marke und Packung. Gesendet wird erst nach „Meldung senden“. Die Meldung erscheint erst nach einer Prüfung im Katalog.</li>
+<li><strong>Preis teilen</strong> (im Artikel, nur bei Artikeln mit Barcode): Die Vorschau zeigt Barcode, Packung, Betrag, Währung und die <strong>Kaufwoche</strong> (kein genaues Datum) sowie deine Angabe, ob es ein Angebot war („Ohne Rabatt“, „Sonderangebot/Rabatt“ oder „Weiß ich nicht“). Gesendet wird erst nach „Meldung senden“. Den Laden sendet die App nur, wenn du „Laden mitsenden“ anhakst. Gemeldete Preise werden geprüft und nur als Wochenwert (Median aus mindestens drei Meldungen) veröffentlicht, nie einzeln.</li>
+<li>Jede Meldung trägt einen zufälligen Meldungsschlüssel, damit eine wiederholte Zustellung nur einmal zählt. Er gehört zur Meldung, nicht zu deinem Gerät, und wird nach 14 Tagen gelöscht. Rohmeldungen löscht der Dienst nach spätestens 400 Tagen (Preise) bzw. 180 Tagen nach der Prüfung (Produktdaten).</li>
+<li><strong>Verlauf ansehen</strong> (Abschnitt „Gemeldete Preise“) lädt die Wochenwerte erst, wenn du darauf tippst. Dabei steht der Barcode in der Adresse der Anfrage; die Protokolle des Hosters enthalten keine IP-Adresse.</li></ul>
+<h2>Angebote aus Prospekten</h2><ul>
+<li>Ist die Produktsuche eingeschaltet, lädt die App höchstens einmal am Tag die Liste aller laufenden Angebote vom Sammilabs-Katalog. Die Anfrage enthält nichts aus der App: keine Barcodes, keine Liste, keinen Standort. Ob ein Angebot zu deinen Artikeln passt und ob ein regelmäßiger Artikel gerade deutlich günstiger ist, rechnet die App auf dem Gerät aus.</li>
+<li>Ist die Produktsuche abgeschaltet, lädt die App keine Angebote.</li></ul>
+<h2>Kamera (iPhone, iPad, Android)</h2><ul>
+<li>Die Kamera öffnet sich erst, wenn du auf „Barcode scannen“ oder beim Koppeln auf „QR-Code scannen“ tippst, und schließt sich nach dem Scan oder beim Abbrechen.</li>
+<li>Das Bild wird nur auf dem Gerät nach dem Strichcode bzw. QR-Code durchsucht. Bilder werden weder gespeichert noch übertragen. Es ist kein Dienst eines Dritten beteiligt.</li>
+<li>Ohne Kamera-Erlaubnis kannst du den Code eintippen. Am Computer gibt es keinen Kamerazugriff, dort genügen Eingabe und USB-Handscanner.</li></ul>
+<h2>Standort (nur iPhone, iPad, Android)</h2><ul>
+<li>Der Standort wird nur abgefragt, wenn du in „Unterwegs“ auf „In meiner Nähe“ tippst, und nur, solange die App offen ist.</li>
+<li>Die App liest dann eine einzige Position, berechnet auf dem Gerät die Entfernungen zu den Läden der geladenen Filialdaten und verwirft die Position. Sie wird weder gespeichert noch übertragen, auch nicht an gekoppelte Geräte.</li>
+<li>Ohne Erlaubnis wählst du den Ort aus der Liste. Am Computer gibt es nur die Ortswahl.</li></ul>
+<h2>„Route öffnen“</h2><p>Tippst du bei einem Laden auf „Route öffnen“, übergibt die App die Koordinaten und den Namen dieses Ladens an eine Karten-App bzw. Karten-Website:</p>
+<ul>
+<li>Mac, iPhone, iPad: Apple Karten</li>
+<li>Android: die Karten-App, die du für Ortsangaben eingestellt hast</li>
+<li>Windows, Linux: openstreetmap.org im Standardbrowser</li></ul>
+<p>Übergeben wird nur das Ziel, nicht deine Position. Was die Karten-App oder Website danach tut, liegt bei deren Anbieter.</p>
+<h2>Filialdaten</h2><p>Die mitgelieferten Testdaten sind erfunden. Ein eigenes Filialdaten-Paket lädst du über „Paket aus Datei laden“. Die App liest nur die Datei, die du auswählst.</p>
+<h2>Was nicht passiert</h2><ul>
+<li>keine Verbindung zu einem Server außer dem Sammilabs-Katalog (Produktsuche, Angebote, freiwillige Meldungen; abschaltbar) und „Route öffnen“ auf Wunsch</li>
+<li>keine Werbe- oder Analysekennung, kein Fingerprinting</li>
+<li>keine Kontakte, Fotos, Mikrofon, Bluetooth oder Hintergrundortung</li>
+<li>kein Einnahmeplan und keine Ersatzvorschläge für Medikamente</li></ul>
+<h2>Käufe und Downloads</h2><p>Beim Kauf im App Store verarbeitet Apple die nötigen Daten nach seinen eigenen Datenschutzbestimmungen; der Anbieter erhält keine personenbezogenen Daten der Käufer. Die Pakete für Android, Windows und Linux gibt es auf <a href="https://sammilabs.de">sammilabs.de</a>; für den Download gilt die Datenschutzerklärung dieser Website.</p>
 <h2>Diese Webseite</h2><p>Diese Seite wird über GitHub Pages bereitgestellt. Beim Aufruf verarbeitet GitHub technisch notwendige Daten (z. B. IP-Adresse) nach seinen eigenen Datenschutzbestimmungen; der Anbieter der App erhält davon nichts. Anfragen über GitHub-Issues sind öffentlich.</p>
 <h2>Verantwortlich und Kontakt</h2><p>Sammi ElPadre (Pseudonym) · Kontakt über <a href="https://github.com/SammiElPadre/Einkaufszettel/issues/new">GitHub</a>.</p>
 <footer>Sammilabs Einkaufszettel · ohne Konto, ohne Werbung, ohne Tracking · Sammi ElPadre (Pseudonym)</footer></main></body></html>
